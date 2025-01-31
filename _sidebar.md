@@ -7,7 +7,7 @@
   - [Highly recommended steps](wiki/Highly-recommended-steps)
 - [Available methods](wiki/Available-methods)
 - [Tutorials](wiki/Tutorials)
-  - [User JWT](wiki/Tutorials/JWT)
+  - [User token](wiki/User-token)
   - [Payment Validation](wiki/Tutorials/Payment-validation)
 - [FAQ](wiki/FAQ)
 - [Contact us](wiki/Contact-us)
