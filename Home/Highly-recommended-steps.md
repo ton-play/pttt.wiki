@@ -8,6 +8,7 @@ These steps will help you become more attractive to users, reduce your marketing
 
 - **MARKETING TOOLS.** This methods are necessary to collect game analytics in order to launch leaderboards and special tasks.  
 ----
+[Back: Required steps](Required steps)
 <div dir="rtl">
 
 [Next: Available methods](Available-methods)
