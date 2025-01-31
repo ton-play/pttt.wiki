@@ -19,7 +19,7 @@ A: We have limit for `data` = 10Kb and `key` length <= 50 symbols
 
 Q: How do I know that user in my game is properly authenticated?
 
-A: You have the method [`getToken()`](Available-methods#gettoken----token-token-) that returning `token` field . It is JWT format of token and you can [read more about it](User-token) and [validate](User-token#decode-jwt) over API or inplace with [public key](https://pd-static.playdeck.io/static/public.key)
+A: You have the method [`getToken()`](Available-methods#gettoken----token-token-) that returning `token` field . It is JWT format of token and you can [read more about it](User-token) and [validate](User-token#validate-user-jwt) over API or inplace with [public key](https://pd-static.playdeck.io/static/public.key)
 
 ---
 
