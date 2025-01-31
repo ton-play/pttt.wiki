@@ -1,6 +1,4 @@
----
-title: User JWT
----
+
 ## Get JWT
 
 You can get a user token using the method:
