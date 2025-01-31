@@ -5,4 +5,4 @@
 ----
 <div dir="rtl">
 
-[Next: Game requirements](Game requirements)
+[Next: Game requirements](Game-requirements)
