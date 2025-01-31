@@ -1,4 +1,4 @@
 
 
-- [User JWT](wiki/Tutorials/JWT)
-- [Payment validation](wiki/Tutorials/Payment-validation)
+- [User token](wiki/User-token)
+- [Payment validation](wiki/Payment-validation)
