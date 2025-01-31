@@ -58,3 +58,8 @@ parent.postMessage(payload, '*');
 
 
 Please find usage examples and detailed information on each method in our guide below.
+
+----
+<div dir="rtl">
+
+[Next: Required steps](Required-steps)
