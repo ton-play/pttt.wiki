@@ -60,6 +60,7 @@ parent.postMessage(payload, '*');
 Please find usage examples and detailed information on each method in our guide below.
 
 ----
+[Back: Full process overview](Full-process-overview)
 <div dir="rtl">
 
 [Next: Required steps](Required-steps)
