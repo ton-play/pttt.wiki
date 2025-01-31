@@ -44,6 +44,11 @@ A: Yes. Our platform supports format links: https://t.me/playdeckbot/market?star
 These links can be obtained inside the game using the [customShare](https://github.com/ton-play/playdeck-integration-guide/wiki/2.-Integration-guide#3-sharing-and-opening-links) or [getShareLink](https://github.com/ton-play/playdeck-integration-guide/wiki/2.-Integration-guide#3-sharing-and-opening-links) methods. And you can get parameters using [getUserProfile](https://github.com/ton-play/playdeck-integration-guide/wiki/2.-Integration-guide#1-getting-user-information)
 
 ----
+<div dir="ltr">
+
+[Back: Payment Validation](Payment-Validation)
+
 <div dir="rtl">
 
 [Next: Contact us](Contact-us)
+
