@@ -1,4 +1,4 @@
-- [Welcome](/Home/Welcome)
+- [Welcome](wiki/Welcome)
   - [Glossary](/Home/Glossary)
   - [Game requirements](/Home/Game-requirements)
   - [Full process overview](/Home/Full-process-overview)
