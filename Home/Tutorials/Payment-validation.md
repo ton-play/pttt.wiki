@@ -3,6 +3,8 @@
 
 ## Payments via Telegram Stars
 
+Telegram stars is the internal currency of telegram. Payment through it can be made using **Wrapper**. 
+
 To track successful payments, set up a publicly accessible webhook that accepts POST requests with the specified payload format. **For example, this:**
 
 ```json
@@ -78,9 +80,6 @@ Using **the example game_token** =  hpXXKPbIWT to sign it and get **hash**=68fa4
 
 **All of the data above: request, hash and check string is an example of validation process.**
 When validating the request you received from **PlayDeck**, hash you got in the event must match the data you received after signing the control check string with the token. This way you can make sure that you received the request exactly from **PlayDeck**. 
-
-
-Telegram stars is the internal currency of telegram. Payment through it can be made using **Wrapper**. 
 
 ----
 <div dir="ltr">
