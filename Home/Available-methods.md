@@ -4,7 +4,7 @@
 
 ### Exchange of information with the Wrapper
 
-**loading: (pct: number | undefined) => void**
+#### [`loading: (pct: number | undefined) => void`]()
 ```javascript
 // This method is sent unilaterally only to our integration environment.
 // Causes our integration environment to display the download percentage of your game.
@@ -22,7 +22,7 @@ setTimeout(() => {
   parent.postMessage({ playdeck: { method: 'loading', value: 100 } }, '*');
 }, 1000);
 ```
-**getPlaydeckState: () => boolean**
+#### [`getPlaydeckState: () => boolean`]()
 ```javascript
 // This method will return you information about
 // whether our integration environment overlay is currently open.
@@ -39,7 +39,7 @@ window.addEventListener('message', ({ data }) => {
   }
 });
 ```
-**gameEnd: () => void**
+#### [`gameEnd: () => void`]()
 ```javascript
 // This method is sent unilaterally only to our integration environment.
 // It signals to our integration environment that the game has been over.
@@ -51,7 +51,7 @@ parent.postMessage({ playdeck: { method: 'gameEnd' } }, '*');
 
 ### Payments
 
-**requestPayment: ( { "amount": number, "description": string, "photoUrl?": string, "externalId": string } ) => void**
+#### [`requestPayment: ( { "amount": number, "description": string, "photoUrl?": string, "externalId": string } ) => void`]()
 ```javascript
   /**
   * constraints:
@@ -80,7 +80,7 @@ window.addEventListener('message', ({ data }) => {
 
 > How to open links is described in the chapter **Sharing and opening links.**
 
-**getPaymentInfo: ( { externalId: string } ) => { paid: boolean, telegramId: number | null, datetime: number | null; }**
+#### [`getPaymentInfo: ( { externalId: string } ) => { paid: boolean, telegramId: number | null, datetime: number | null; }`]()
 
 Get the payment status via our backend. It is performed using the externalId that was used at the time the payment was created.
 
@@ -114,7 +114,7 @@ interface PaymentInfo {
 > If externalId order was paid, than paid=true, telegramId=payerTgId, datetime=payTime. Otherwise paid=false, telegramId=null, datetime=null
 
 
-**invoiceClosed: () => { status: 'paid' | 'cancelled' | 'failed' | 'pending' }**
+#### [`invoiceClosed: () => { status: 'paid' | 'cancelled' | 'failed' | 'pending' }`]()
 Payment tracking via the telegram client. As soon as there is a change in the payment process, the variable update will be sent to the game. You cannot call it manually.
 ```javascript
 const parent = window.parent.window;
@@ -133,7 +133,7 @@ window.addEventListener('message', ({ data }) => {
 
 ### Advertising monetization
 
-**showAd: ()**
+#### [`showAd: ()`]()
 
 After this method call you can catch one or more of following events:
 
@@ -173,7 +173,7 @@ window.addEventListener('message', ({ data }) => {
 
 ### Getting user information
 
-**getUserProfile: () => Profile**
+#### [`getUserProfile: () => Profile`]()
 ```javascript
 // This method allows you to get user profile data
 
@@ -205,7 +205,7 @@ window.addEventListener('message', ({ data }) => {
 
 ### Cloud save
 
-**setData: (key: string, data: string) => void**
+#### [`setData: (key: string, data: string) => void`]()
 ```javascript
   /**
    * Set Data - use to save arbitrary data in between sessions.
@@ -226,7 +226,7 @@ window.addEventListener('message', ({ data }) => {
   */
   getData: (key: string) => Object
 ```
-**getData: (key: string) => { key: key, data: data }**
+#### [`getData: (key: string) => { key: key, data: data }`]()
 ```javascript
 // This method allows you to read previously written data by key.
 // If there is no value for this key, it will return an empty object.
@@ -249,7 +249,7 @@ window.addEventListener('message', ({ data }) => {
 
 ### Analytics
 
-**sendGameProgress: (achievements: Achievement[], progress: Progress) => void**
+#### [`sendGameProgress: (achievements: Achievement[], progress: Progress) => void`]()
 ```javascript
 
   interface Achievement {
@@ -276,7 +276,7 @@ window.addEventListener('message', ({ data }) => {
   sendGameProgress: (achievements: Achievement[], progress: Progress) => void
   (for example: sendGameProgress: (achievements: [{name: 'Level 5', description: 'Reach 5th level', points: 100}], progress: {level: 5, isLastLevel: false}) )
 ```
-**sendAnalyticNewSession: (event: Event) => void**
+#### [`sendAnalyticNewSession: (event: Event) => void`]()
 ```javascript
   /**
   * Recording a new game session. If your game has short sessions (for example, floppy bird), 
@@ -284,7 +284,7 @@ window.addEventListener('message', ({ data }) => {
   */
   sendAnalyticNewSession: () => void
 ```
-**sendAnalytics: (event: Event) => void**
+#### [`sendAnalytics: (event: Event) => void`]()
 ```javascript
 /* This method allows you to send game events to our integration environment*/
 
@@ -315,7 +315,7 @@ parent.postMessage(
 
 ### Sharing and opening links
 
-**customShare: (object) => void**
+#### [`customShare: (object) => void`]()
 ```javascript
   // Creating a telegram link with a query string and starts the share procedure
   // You can get a query string from the game using the following methods getUrlParams and getUserProfile
@@ -323,7 +323,7 @@ parent.postMessage(
 const parent = window.parent.window;
 parent.postMessage({ playdeck: { method: "customShare", value: {[key: string]: string} } }, "*");
 ```
-**getShareLink: (object) => string**
+#### [`getShareLink: (object) => string`]()
 ```javascript
 // Creating a telegram link with a query string
 // You can get a query string from the game using the following methods getUrlParams and getUserProfile
@@ -340,7 +340,7 @@ window.addEventListener("message", ({ data }) => {
   }
 });
 ```
-**openTelegramLink: (url: string) => void**
+#### [`openTelegramLink: (url: string) => void`]()
 ```javascript
 // This method allows you to open links from within telegram clients
 // Method is device aware:
@@ -364,7 +364,7 @@ parent.postMessage(
 
 ### User token
 
-**getToken: () => { token: token }**
+#### [`getToken: () => { token: token }`]()
 ```javascript
 // This method allows you to get user JWT token
 
