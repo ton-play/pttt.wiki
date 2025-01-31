@@ -5,5 +5,9 @@ To launch **Game** in **PlayDeck**, you need to check that:
 - **Game** loads within 10 seconds
 - **Game** must implement the mandatory methods
 - **Game** must have in-game analytics enabled
+----
+<div dir="rtl">
+
+[Next: Full process overview](Full-process-overview)
 
 
