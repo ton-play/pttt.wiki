@@ -1,6 +1,4 @@
----
-title: Tutorials
----
 
-- [User JWT](/Home/Tutorials/JWT)
-- [Payment validation](/Home/Tutorials/Payment-validation)
+
+- [User JWT](wiki/Tutorials/JWT)
+- [Payment validation](wiki/Tutorials/Payment-validation)
