@@ -16,4 +16,6 @@
 
 You have games → your players can use Telegram → they want to play your game  with friends directly on Telegram → here comes **PlayDeck**
 
-
+----
+<div dir="rtl">
+[Next: Glossary](Glossary)
