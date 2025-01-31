@@ -53,6 +53,10 @@ This method allows to verify if a User JWT token is valid or not.
 For server side validation you can use this public key [download](https://pd-static.playdeck.io/static/public.key)
 
 ----
+<div dir="ltr">
+
+[Back: Tutorials](Tutorials)
+
 <div dir="rtl">
 
 [Next: Payment Validation](Payment-Validation)
