@@ -1,6 +1,4 @@
----
-title: Highly recommended steps
----
+
 These steps will help you become more attractive to users, reduce your marketing budget, and attract more organic traffic.
 
 - **LOCALIZATION**. The game should consider to use correct user locale for rendering proper UI texts. You can find locale by calling getUserProfile() method OR use devices locale in order of prioriry: (navigator.languages && navigator.languages.length) ? navigator.languages[0] : navigator.language;
