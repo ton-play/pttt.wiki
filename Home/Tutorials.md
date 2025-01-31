@@ -1,4 +1,4 @@
 
 
-- [User token](wiki/User-token)
-- [Payment validation](wiki/Payment-validation)
+- [User token](User-token)
+- [Payment validation](Payment-validation)
