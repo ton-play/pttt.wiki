@@ -380,3 +380,7 @@ window.addEventListener('message', ({ data }) => {
   }
 });
 ```
+----
+<div dir="rtl">
+
+[Next: Tutorials](Tutorials)
