@@ -3,7 +3,7 @@
 
 ## Payments via Telegram Stars
 
-Telegram stars is the internal currency of telegram. Payment through it can be made using **Wrapper**. 
+> Telegram stars is the internal currency of telegram. Payment through it can be made using **Wrapper**. 
 
 To track successful payments, set up a publicly accessible webhook that accepts POST requests with the specified payload format. **For example, this:**
 
