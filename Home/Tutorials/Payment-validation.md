@@ -81,3 +81,8 @@ When validating the request you received from PlayDeck, hash you got in the even
 
 
 Telegram stars is the internal currency of telegram. Payment through it can be made using **Wrapper**. 
+
+----
+<div dir="rtl">
+
+[Next: FAQ](FAQ)
