@@ -1,27 +1,8 @@
 
 ## Get token
 
-You can get a user token using the method:
+You can get a user token using the [getToken()](Available-methods#gettoken----token-token-) method
 
-[`getToken: () => { token: token }`](#get-token)
-
-```javascript
-// This method allows you to get user JWT token
-
-const { parent } = window;
-parent.postMessage({ playdeck: { method: 'getToken' } }, '*');
-
-window.addEventListener('message', ({ data }) => {
-  const playdeck = data?.playdeck;
-  if (!playdeck) return;
-
-  if (playdeck.method === 'getToken') {
-    console.log(playdeck.value); // { token: '123456789...' }
-  }
-});
-```
-
-> More information about the interaction with our platform is written on the [Integration guide](https://github.com/ton-play/playdeck-integration-guide/wiki/2.-Integration-guide)
 
 ## Decode JWT
 JWT is an encoded JSON, so you can easily decode it. Many libraries allow you to do so, or you can check it manually via [jwt.io](https://jwt.io/)
