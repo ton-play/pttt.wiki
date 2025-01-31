@@ -18,4 +18,5 @@ You have games → your players can use Telegram → they want to play your game
 
 ----
 <div dir="rtl">
+
 [Next: Glossary](Glossary)
