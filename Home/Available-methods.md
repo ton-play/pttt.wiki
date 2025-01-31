@@ -1,6 +1,4 @@
----
-title: Available methods
----
+
 
 ## Required Steps
 
