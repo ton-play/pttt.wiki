@@ -42,3 +42,8 @@ Q: Is it possible to implement the functionality of a referral system or game ro
 
 A: Yes. Our platform supports format links: https://t.me/playdeckbot/market?startapp=eyJnYW1lIjp7I... The params "startparam" contains a non-standard jwt.
 These links can be obtained inside the game using the [customShare](https://github.com/ton-play/playdeck-integration-guide/wiki/2.-Integration-guide#3-sharing-and-opening-links) or [getShareLink](https://github.com/ton-play/playdeck-integration-guide/wiki/2.-Integration-guide#3-sharing-and-opening-links) methods. And you can get parameters using [getUserProfile](https://github.com/ton-play/playdeck-integration-guide/wiki/2.-Integration-guide#1-getting-user-information)
+
+----
+<div dir="rtl">
+
+[Next: Contact us](Contact-us)
