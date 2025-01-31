@@ -5,6 +5,7 @@ These integration steps will allow you to launch your game on the platform and c
 - **IN-APP PURCHASING**. If your app includes in-app payments, they must be processed exclusively through TG Stars.
 - **IN-APP ADVERTIZING**. If your game includes ads, they should be implemented using the method available via the link.
 ----
+[Back: Get started](Get-started)
 <div dir="rtl">
 
 [Next: Highly recommended steps](Highly-recommended-steps)
