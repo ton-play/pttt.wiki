@@ -26,7 +26,7 @@ hash - event signature.
 
 We use a signature for each event to prevent malicious requests on your webhook endpoints. 
 
-You can verify that this event was sent by the original PlayDeck service and the integrity of the data received by comparing the received hash parameter with the hexadecimal representation of the HMAC-SHA-256 signature of the data-check-string with the SHA256 hash of the **game_token** (provided from our side) used as a secret key.
+You can verify that this event was sent by the original **PlayDeck** service and the integrity of the data received by comparing the received hash parameter with the hexadecimal representation of the HMAC-SHA-256 signature of the data-check-string with the SHA256 hash of the **game_token** (provided from our side) used as a secret key.
 
 Data-check-string is a concatenation of all received fields of the object payment ,  sorted in alphabetical order in the format key=<value> with a line feed character ('\n', 0x0A) used as a separator – e.g.
 
@@ -77,7 +77,7 @@ As a result, **for the example event above** we get data check string:
 Using **the example game_token** =  hpXXKPbIWT to sign it and get **hash**=68fa4570ea8134e9381a72b771ea00184db008be5ad98ab9283935653db3cb5d. 
 
 **All of the data above: request, hash and check string is an example of validation process.**
-When validating the request you received from PlayDeck, hash you got in the event must match the data you received after signing the control check string with the token. This way you can make sure that you received the request exactly from PlayDeck. 
+When validating the request you received from **PlayDeck**, hash you got in the event must match the data you received after signing the control check string with the token. This way you can make sure that you received the request exactly from **PlayDeck**. 
 
 
 Telegram stars is the internal currency of telegram. Payment through it can be made using **Wrapper**. 
