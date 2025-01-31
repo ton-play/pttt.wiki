@@ -1,5 +1,5 @@
 
-## Get JWT
+## Get token
 
 You can get a user token using the method:
 
