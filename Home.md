@@ -1,3 +1,7 @@
+# PlayDeck Guide to Launch your game inside Telegram
+
+![playdeck_doc_cover](https://pd-static.playdeck.io/static/home.jpeg)
+
 - [Welcome](wiki/Welcome)
   - [Glossary](wiki/Glossary)
   - [Game requirements](wiki/Game-requirements)
